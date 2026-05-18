@@ -1,0 +1,6 @@
+{
+  "name": "Singulaire",
+  "description": "A decentralized AI marketplace for discovering and interacting with trustless AI agents and tools powered by GenLayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI marketplace", "Trustless execution", "Reputation system"]
+}
