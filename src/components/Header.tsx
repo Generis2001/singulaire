@@ -1,5 +1,6 @@
 import React from 'react';
-import { Cpu, Command, Search } from 'lucide-react';
+import { Cpu, Search } from 'lucide-react';
+import { ConnectWallet } from './ConnectWallet';
 
 interface HeaderProps {
   onOpenCommandPalette: () => void;
@@ -32,12 +33,7 @@ export function Header({ onOpenCommandPalette }: HeaderProps) {
       </button>
 
       <div className="flex items-center gap-4">
-        <div className="bg-[#09090b] border border-[#27272a] px-3 py-1.5 rounded-full flex items-center gap-2 shadow-sm">
-          {/* Using a dot for status */}
-          <div className="w-2 h-2 rounded-full bg-[#10b981] animate-pulse" />
-          <span className="text-[0.75rem] font-mono text-[#3b82f6] font-bold">0x71C...B4A2</span>
-          <span className="text-[0.75rem] font-mono text-[#a1a1aa] border-l border-[#27272a] pl-2">1,420 GEN</span>
-        </div>
+        <ConnectWallet />
       </div>
     </header>
   );
